@@ -1,0 +1,10 @@
+# Gaussian gain for parity readout
+
+How much squeezing turns exponentially expensive parity tests into polynomial ones? At fixed optical transmission strictly between zero and one, the required intensity gain has order 1/(ε log(1/ε)) for a promised parity magnitude ε. Even mixing the entire sample in a Gaussian interferometer before the loss cannot lower this order.
+
+README.md — result and reproduction command
+science/results.md — A bounded homodyne estimator
+science/analysis.md — What the lost light reveals
+references/README.md — antecedents and boundaries
+learning/README.md — educational source, worked bridge and 30 milestones
+verification/check.py — finite checks only

@@ -8,3 +8,6 @@ science/analysis.md — What the lost light reveals
 references/README.md — antecedents and boundaries
 learning/README.md — educational source, worked bridge and 30 milestones
 verification/check.py — finite checks only
+
+Reading parity under hidden uniform loss — science/squeezed-uniform-loss.md
+At mean photon number at most one and parity magnitude at least ε, a single squeezer per copy with intensity gain at most 1/ε permits O(ε⁻² log²(1/ε)) copies without a pilot. Randomized single-quadrature homodyne requires Ω(ε^(−7/2)) copies.

@@ -18,6 +18,14 @@ Python 3.10+ integrates the degree-three kernel by exact factorial moments. The 
 python3 verification/check.py
 ```
 
+## Reading parity under hidden uniform loss
+
+At mean photon number at most one and parity magnitude at least ε, a single squeezer per copy with intensity gain at most 1/ε permits O(ε⁻² log²(1/ε)) copies without a pilot. Randomized single-quadrature homodyne requires Ω(ε^(−7/2)) copies.
+
+Oriented squeezing selects the phase-space scales that contribute to input parity. See also [Quantum-Pilot-Wigner-Readout](https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout). Inverting the uniformly averaged loss channel recovers those contributions without learning the individual transmissions.
+
+[Result and argument](science/squeezed-uniform-loss.md) · [Reproducible checks](verification/check_squeezed_uniform_loss.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

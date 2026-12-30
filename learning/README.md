@@ -45,3 +45,9 @@ Each row builds on the previous one. The first 12 steps connect the source to th
 | M30 | When is testing polynomial? | Combine the opposing gain inequalities. |
 
 [Theorem](../science/results.md) · [What the lost light reveals](../science/analysis.md) · [Reproduction](../README.md)
+
+## Reading parity under hidden uniform loss
+
+Use [Weedbrook et al., *Gaussian Quantum Information*](https://arxiv.org/abs/1110.3234v1), §§II.A–C, II.E and V.B alongside the existing milestones. Rotate the squeeze axis and the readout together. Why does averaging this setting remove number coherences while preserving parity? Check the gain cap at the largest radial scale.
+
+[Work through the argument](../science/squeezed-uniform-loss.md).
